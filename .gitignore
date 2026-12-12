@@ -1,0 +1,10 @@
+# Keep the book and study PDFs OUT of the public repository (copyright).
+*.pdf
+private/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
